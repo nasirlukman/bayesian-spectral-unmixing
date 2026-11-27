@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# input data and script outputs are not distributed
+data/*
+!data/README.md
+outputs/
+*.npy
+*.npz

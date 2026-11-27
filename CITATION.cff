@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis below."
+title: "Bayesian spectral unmixing with Hapke's model"
+type: software
+authors:
+  - family-names: Lukman
+    given-names: Muhamad Nasir
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/nasirlukman/bayesian-spectral-unmixing"
+keywords:
+  - hyperspectral
+  - spectral unmixing
+  - Bayesian inference
+  - MCMC
+  - Hapke model
+  - mineral quantification
+preferred-citation:
+  type: thesis
+  title: "Bayesian approach on hyperspectral unmixing of sandstone rock using Hapke's model"
+  authors:
+    - family-names: Lukman
+      given-names: Muhamad Nasir
+  year: 2024
+  thesis-type: "MSc thesis"
+  institution:
+    name: "Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente"
+  url: "http://essay.utwente.nl/101556/"

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsu"
+version = "1.0.0"
+description = "Bayesian spectral unmixing of mineral mixtures with Hapke's model (MSc thesis code)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhamad Nasir Lukman" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "numba>=0.58",
+    "matplotlib>=3.7",
+]
+keywords = ["hyperspectral", "spectral unmixing", "bayesian", "mcmc", "hapke", "mineralogy"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.optional-dependencies]
+scripts = ["corner", "mpltern", "tqdm"]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/nasirlukman/bayesian-spectral-unmixing"
+"Blog post" = "https://nasirlukman.github.io/blog/2024/bayes-unmixing/"
+Thesis = "http://essay.utwente.nl/101556/"
+
+[tool.setuptools]
+packages = ["bsu"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

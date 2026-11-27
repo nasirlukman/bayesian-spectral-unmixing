@@ -1,0 +1,17 @@
+name: bsu
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - numba
+  - matplotlib
+  - corner
+  - tqdm
+  - pytest
+  - pip
+  - pip:
+      - mpltern
+      - -e .
